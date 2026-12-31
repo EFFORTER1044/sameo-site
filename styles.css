@@ -338,6 +338,26 @@ summary:focus-visible {
   color: transparent;
 }
 
+.hero-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: -6px 0 18px;
+  font-size: clamp(0.98rem, 2.2vw, 1.12rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.45;
+}
+
+.hero-brand-en {
+  color: var(--rose-600);
+}
+
+.hero-brand-ko {
+  color: var(--ink);
+}
+
 .lead {
   max-width: 33em;
   margin: 0 0 28px;
@@ -854,6 +874,207 @@ summary:focus-visible {
   .trust-list li {
     justify-content: flex-start;
     font-size: 0.8rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Brand philosophy
+   -------------------------------------------------------------------------- */
+
+.section-philosophy {
+  scroll-margin-top: 72px;
+  padding-top: clamp(34px, 5.5vw, 64px);
+  padding-bottom: clamp(40px, 6.5vw, 80px);
+  background:
+    radial-gradient(760px 420px at 8% 0%, #ffe9dd 0%, rgba(255, 233, 221, 0) 68%),
+    var(--bg);
+}
+
+.phil-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  gap: clamp(24px, 4.5vw, 56px);
+  align-items: center;
+}
+
+.phil-copy .section-title {
+  margin-bottom: 12px;
+}
+
+.section-title .grad {
+  background: linear-gradient(100deg, #f0436a 0%, #ff7a45 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.phil-mark {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin: 0 0 16px;
+  font-size: clamp(1.45rem, 3.6vw, 2rem);
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.phil-mark-same {
+  color: var(--ink);
+}
+
+.phil-mark-op {
+  color: var(--peach);
+  font-weight: 800;
+}
+
+.phil-mark-o {
+  color: var(--rose);
+}
+
+.phil-mark-name {
+  background: linear-gradient(100deg, #f0436a 0%, #ff7a45 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: 0.01em;
+}
+
+.phil-en {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: clamp(1.1rem, 2.6vw, 1.36rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
+}
+
+.phil-motto {
+  margin-top: clamp(18px, 3vw, 28px);
+  padding: 16px 20px;
+  border-left: 4px solid var(--rose);
+  border-radius: 0 18px 18px 0;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.phil-motto-en {
+  margin: 0 0 6px;
+  color: var(--rose-600);
+  font-size: clamp(1rem, 2.3vw, 1.16rem);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.45;
+}
+
+.phil-motto-en span {
+  white-space: nowrap;
+}
+
+.phil-motto-ko {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+.phil-card {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, #ffffff 0%, #fff2e9 100%);
+  box-shadow: var(--shadow-md);
+}
+
+.phil-card::before {
+  content: "\201C";
+  position: absolute;
+  right: 20px;
+  top: -6px;
+  color: #ffe0d1;
+  font-size: 7.5rem;
+  font-weight: 900;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.phil-quote {
+  position: relative;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.phil-quote p {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.16rem, 2.8vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.52;
+}
+
+.phil-lines {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.phil-lines li {
+  padding: 12px 16px;
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink-2);
+  font-size: 0.97rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.phil-lines li span {
+  color: var(--rose-600);
+  font-weight: 800;
+}
+
+.phil-close {
+  position: relative;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px dashed #f0d3c4;
+  color: var(--ink-2);
+  font-size: 0.97rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.phil-close b {
+  color: var(--ink);
+  font-weight: 900;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 900px) {
+  .phil-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .phil-lines li {
+    padding: 11px 14px;
+    font-size: 0.93rem;
+  }
+  .phil-card::before {
+    font-size: 5.6rem;
+    right: 14px;
   }
 }
 
@@ -1447,6 +1668,12 @@ summary:focus-visible {
   color: var(--muted);
   font-size: 0.9rem;
   font-weight: 600;
+}
+
+.footer-brandline {
+  color: var(--rose-600);
+  font-weight: 700;
+  font-size: 0.86rem;
 }
 
 .footer-nav {
